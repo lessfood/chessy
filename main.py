@@ -32,6 +32,7 @@ while running:
 
     # RENDER YOUR GAME HERE
     chess_board.draw_background(screen)
+    chess_board.draw_piece(screen, (0, 0), "wb")
 
     # flip() the display to put your work on screen
     pygame.display.flip()

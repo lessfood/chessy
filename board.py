@@ -44,6 +44,14 @@ class Board:
             # flip the color at every x
             dark_square = not dark_square
 
+    def draw_piece(self, screen: pygame.Surface, position:tuple, piece: str):
+
+        img = pygame.image.load(f"assets/{piece}.png").convert_alpha()
+        screen.blit(img, position)
+                
+
+    def draw_pieces(self, screen: pygame.Surface):
+        pass
 
 
 
